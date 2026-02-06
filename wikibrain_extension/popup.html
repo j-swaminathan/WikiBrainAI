@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body { width: 320px; padding: 15px; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f9f9f9; }
+        h3 { color: #333; text-align: center; }
+        .btn { width: 100%; padding: 10px; margin: 8px 0; cursor: pointer; border: none; border-radius: 5px; font-weight: bold; transition: opacity 0.2s; }
+        .btn:hover { opacity: 0.9; }
+        .ingest-btn { background: #f0ad4e; color: white; }
+        .ask-btn { background: #0275d8; color: white; }
+        .secondary-btn { background: #6c757d; color: white; font-size: 0.8em; }
+        
+        input { width: 92%; padding: 10px; margin-bottom: 10px; border: 1px solid #ddd; border-radius: 4px; }
+        .section { display: none; background: white; padding: 10px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .active { display: block; }
+        #response-text { font-size: 0.9em; color: #444; line-height: 1.4; margin-top: 10px; border-left: 3px solid #0275d8; padding-left: 10px; }
+    </style>
+</head>
+<body>
+    <h3>WikiBrain AI</h3>
+
+    <div id="nav-buttons">
+        <button id="ask-nav" class="btn ask-btn">Ask a Question</button>
+        <button id="ingest-nav" class="btn ingest-btn">Ingest Topic</button>
+    </div>
+
+    <div id="ask-section" class="section">
+        <input type="text" id="question-input" placeholder="What happened in WW1?">
+        <button id="submit-ask" class="btn ask-btn">Get Answer</button>
+        <p id="response-text"></p>
+        <button id="back-from-ask" class="btn secondary-btn">Back</button>
+    </div>
+
+    <div id="login-section" class="section">
+        <h4>Authorized Access Only</h4>
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+        <button id="submit-login" class="btn ingest-btn">Login</button>
+        <button id="back-from-login" class="btn secondary-btn">Back</button>
+    </div>
+
+    <div id="main-controls" class="section">
+        <h4>Knowledge Ingestion</h4>
+        <input type="text" id="topic-input" placeholder="Topic (e.g. SpaceX)">
+        <button id="submit-ingest" class="btn ingest-btn">Start Ingesting</button>
+        <button id="logout-btn" class="btn secondary-btn">Logout</button>
+        <button id="back-from-ingest" class="btn secondary-btn">Back</button>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
